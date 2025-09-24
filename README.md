@@ -1,5 +1,4 @@
 # Pig-Game
-Demo: https://pig-game-v2.netlify.app/
 
 Pig is a simple dice game.
 ![Screenshot (18)](https://github.com/paul-abhirup/Pig-Game/assets/109401471/7c047e47-19e4-4c8c-9136-6ca6a1bbcab5)
